@@ -1,0 +1,19 @@
+## Planning for the spotlight contributors section on the MDN Web Docs homepage
+
+Please add contributors here we want to reach out to for our monthly contributor spotlight on the MDN Web Docs homepage.
+
+> NOTE: Do not post any personally identifiable information here, just the GitHub username and a link to their contributions are enough.
+
+## People
+
+### OnkarRuikar
+
+- [GitHub profile](https://github.com/OnkarRuikar)
+- [Contributions on content](https://github.com/mdn/content/commits?author=OnkarRuikar)
+- [Contributions on Yari](https://github.com/mdn/yari/commits?author=OnkarRuikar)
+
+### danielhjacobs
+
+- [GitHub profile](https://github.com/danielhjacobs)
+- [Contributions on content](https://github.com/mdn/content/commits?author=danielhjacobs)
+- [Contributions on Yari](https://github.com/mdn/yari/commits?author=danielhjacobs)
