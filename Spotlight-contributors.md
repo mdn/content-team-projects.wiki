@@ -17,3 +17,5 @@ Please add contributors here we want to reach out to for our monthly contributor
 - [GitHub profile](https://github.com/danielhjacobs)
 - [Contributions on content](https://github.com/mdn/content/commits?author=danielhjacobs)
 - [Contributions on Yari](https://github.com/mdn/yari/commits?author=danielhjacobs)
+
+> NOTE: If you would like to be considered for a future contributor spotlight, please reach out to [@schalkneethling on Matrix](https://matrix.to/#/%23mdn:mozilla.org)
