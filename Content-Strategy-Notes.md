@@ -1,4 +1,4 @@
-## Interop
+### Interop
 
 - Cascade layers
 - Color spaces & functions
@@ -16,3 +16,5 @@
 - Transforms
 
 [See dashboard](https://wpt.fyi/results/?label=experimental&label=master&aligned)
+
+Performance APIs
