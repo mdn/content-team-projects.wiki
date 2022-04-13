@@ -3,3 +3,7 @@ A place to capture project ideas & notes. If there are related issues they can b
 ## Project ideas
 
 - Improve CSS Learn docs
+
+## Platform
+
+- Add Web Extensions into menu https://github.com/mdn/yari/issues/5876
