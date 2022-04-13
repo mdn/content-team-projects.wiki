@@ -7,3 +7,4 @@ A place to capture project ideas & notes. If there are related issues they can b
 ## Platform
 
 - Add Web Extensions into menu https://github.com/mdn/yari/issues/5876
+- Make 404 pages more useful https://github.com/mdn/yari/issues/5973
