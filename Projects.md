@@ -3,8 +3,10 @@ A place to capture project ideas & notes. If there are related issues they can b
 ## Project ideas
 
 - Improve CSS Learn docs
+- Think about where Firefox Web Developer release notes _should_ be (ie not MDN)
 
 ## Platform
 
 - Add Web Extensions into menu https://github.com/mdn/yari/issues/5876
 - Make 404 pages more useful https://github.com/mdn/yari/issues/5973
+- @scrolltimeline can't work with the current interactive-example system (it's a scroll thing)
