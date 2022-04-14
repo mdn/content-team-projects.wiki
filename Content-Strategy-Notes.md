@@ -31,4 +31,6 @@
 - Web GPU needs documenting
 - Web Audio v2 is coming
 - CSS Custom Highlight API
-- 
+- Codecs page <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Containers">https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Containers</a>
+- Learn/Accessibility needs updating
+- Canvas API updates
