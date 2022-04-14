@@ -2,6 +2,11 @@ A place to capture project ideas & notes. If there are related issues they can b
 
 ## Project ideas
 
+- Content tools
+  - FF rel automation
+  - Github analytics
+  - Track upcoming content
+  - Google analytics reports
 - Improve CSS Learn docs
 - Think about where Firefox Web Developer release notes _should_ be (ie not MDN)
 
