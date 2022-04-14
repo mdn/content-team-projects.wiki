@@ -5,6 +5,8 @@ A place to capture project ideas & notes. If there are related issues they can b
 - Content tools
   - FF rel automation
   - Github analytics
+    - Repos over time
+    - Contributors over time
   - Track upcoming content
   - Google analytics reports
 - Improve CSS Learn docs
