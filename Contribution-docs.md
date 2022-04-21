@@ -1,6 +1,16 @@
-Two parts - things that are interesting to contributors & things that are interesting to us & maintainers
+## Overview
 
-Change the name - it's the MDN Contribution Handbook
+This is the tracking doc for the MDN Content teams project: Contributors Docs
+
+The approach would be to define two major sections for the docs:
+- Help for contributors
+- Guidelines for core team and maintainers
+
+## Tasks
+
+Each of these will be converted into its own issue when work is undertaken and linked here:
+
+- [ ] Change the name - it's the MDN Contribution Handbook
 
 Intro (homepage) Explains MDN is open source
 - Etiquette/Code of Conduct/CPG etc...
