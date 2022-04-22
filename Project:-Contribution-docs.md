@@ -18,7 +18,7 @@ Each of these will be converted into its own issue when work is undertaken and l
 
 ### Pages
 
-- [ ] Home
+- [ ] Home https://github.com/mdn/content-team-projects/issues/13
   - Explain MDN is open source
   - Link to two areas: Contribution & Governance
   - Etiquette/Code of Conduct/CPG etc...
