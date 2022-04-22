@@ -37,4 +37,11 @@ Really does a lot to help folks on the Learn Discourse
 - [Contributions on Yari](https://github.com/mdn/yari/commits?author=AnilSeervi)
 - [Contributions on Interactive examples](https://github.com/mdn/interactive-examples/commits?author=AnilSeervi)
 
+### NiedziolkaMichal
+
+- [GitHub profile](https://github.com/NiedziolkaMichal)
+- [Contributions on content](https://github.com/mdn/content/commits?author=NiedziolkaMichal)
+- [Contributions on Yari](https://github.com/mdn/yari/commits?author=NiedziolkaMichal)
+- [Contributions on Interactive examples](https://github.com/mdn/interactive-examples/commits?author=NiedziolkaMichal)
+
 > NOTE: If you would like to be considered for a future contributor spotlight, please reach out to [@schalkneethling on Matrix](https://matrix.to/#/%23mdn:mozilla.org)
