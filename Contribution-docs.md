@@ -125,17 +125,29 @@ Copy and re-write information. We'll move/update existing docs at the end of the
 - [ ] guidelines/writing_style_guide: Use for new Writing Style Guide and some bits for general page overview, remove, redirect
 - [ ] kitchensink: Can't do anything with this at the moment, so we'll leave it until we can (macros are removed)
 - [ ] product_advisory_board: Is part of about, can be removed and redirected there. Take any useful info from sub pages and make org wide
+We can keep most of the below structures as is, just put them in the right place. Probably a case for index pages to list links to macros, components & page types
+- [ ] structures/ Can keep the copy here
+- [ ] structures/banners_notices
+- [ ] structures/code_examples
+- [ ] structures/compatibity_tables
+- [ ] structures/live_samples
+- [ ] structures/macros: Two sub pages, commonly used & other. Possibly merge into one for macro page. Remove, redirect
+- [ ] structures/page_types: Include all of these, as is. One thing that would be nice is to separate the template from the 'How To' or possibly have a blank template
+- [ ] structures/quick_links: This has both component and macro in.
+- [ ] structures/specifications_table: Macro instructions and more for if a macro isn't suitable. Should be integrated to common macros
+- [ ] structures/syntax_sections
+- [ ] tools/kumascript: This is related more to yari than writing docs
+- [ ] tools/sample_server: Is this a thing anymore?
+- [ ] tools/unsupported_get_api: A yari thing
+- [ ] yari/ More yari :)
 
 ## Notes
 
 - [ ] Is there an org level way of mentioning the MDN team (for bat signal)?
+- [ ] Does github have a way to tell people when these docs have changed?
 
-Remove 'Who makes MDN' - this info will be mdn/about
-Remove 'Meetings' - make a note of editorial when reaching out to peers
+### Discussions
 
-Does github have a way to tell people when these docs have changed?
+19.04.22: Started creating a new sidebar structure based on reader flow & splitting up writing with governance
 
-### Pages already on MDN
-
-- Keep About
-- Merge at_ten et al into history
+22.04.22: _How_ should we write this? There's things which are org wide & not specific to content - does that influence where these docs are, or should they be split?
