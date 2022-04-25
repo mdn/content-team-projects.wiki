@@ -65,7 +65,7 @@ etc... (There's lots here)
 
 #### Governance Section
 
-- [ ] Landing page
+- [ ] Landing page https://github.com/mdn/content-team-projects/issues/16
   - Etiquette/Code of Conduct/CPG etc...
   - How to get in touch/ask questions/get help (matrix)
 - [ ] Users & teams
