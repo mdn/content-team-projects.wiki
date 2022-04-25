@@ -21,60 +21,65 @@ Each of these will be converted into its own issue when work is undertaken and l
 - [ ] Home https://github.com/mdn/content-team-projects/issues/13 [1. 3. 5.]
   - Explain MDN is open source
   - Link to two areas: Contribution & Governance
-  - Etiquette/Code of Conduct/CPG etc...
+  - Etiquette/Code of Conduct/CPG etc... [29.]
   - How to get in touch/ask questions/get help (matrix)
 
 #### Contribute section
 
 - [ ] Landing page https://github.com/mdn/content-team-projects/issues/15
-  - Ways to contribute: Fixing issues, Learn forum, Translated content
+  - Ways to contribute: Fixing issues, Learn forum, Translated content [11.]
   - Quick start guide (for people who are familiar with git) link to more detailed guide
-  - Overview of other repositories (examples, data, bcd)
-  - How MDN works (yari, kuma, translated content, deployment time)
-  - Etiquette/Code of Conduct/CPG etc...
+  - Overview of other repositories (examples, data, bcd) [13. 23. 31. 34.]
+  - How MDN works (yari, kuma, translated content, deployment time) [27. 34.]
+  - Etiquette/Code of Conduct/CPG etc... [29.]
   - How to get in touch/ask questions/get help (matrix)
-- [ ] Get started with GitHub and the content repository
+- [ ] Get started with GitHub and the content repository [8. 16.]
 - [ ] Finding issues
-  - Best way to contribute is fixing issues
+  - Best way to contribute is fixing issues [7. 6. 9.]
   - Overview of issue labels
   - Issues on other repositories
 - [ ] Pull requests
   - Opening a pull request
   - What to expect from a review
   - Pull requests we accept (external links, batch changes, batch grammer updates)
-- [ ] Helping with the Learn forum
+- [ ] Helping with the Learn forum [11.]
 - [ ] How to write
-  - What we document (different languages, sections)
-  - Writing style guide
-  - [ ] General page structure overview
-    - Markdown (consistency in elements)
-    - Frontmatter
+  - What we document (different languages, sections) [37. 38.]
+    - webidl [25.]
+  - Writing style guide [26. 28. 41.]
+  - [ ] General page structure overview [41. 45. 47. 52.]
+    - Markdown (consistency in elements) [36.]
+    - Frontmatter [22.]
   - [ ] Different page types
-    - [ ] List different page types & instructions with page templates
+    - [ ] List different page types & instructions with page templates [50.]
       - HTML
-      - CSS
-      - JS
-      - Web API
+      - CSS [17.]
+      - JS [19.]
+      - Web API [25.]
       - Learn
-      - Glossary
+      - Glossary [24.]
+      - HTTP [18.]
 etc... (There's lots here)
-  - Macros
-  - Code examples
-  - Images & media
+  - Macros [49. 51. 52.]
+  - Code examples [14. 15. 35. 46. 48. 53.]
+  - Images & media [40.]
   - Attribution, copyright, licensing (see mdn/about)
+  - Removing/moving pages [36.]
 
 #### Governance Section
 
 - [ ] Landing page https://github.com/mdn/content-team-projects/issues/16
-  - Etiquette/Code of Conduct/CPG etc...
+  - Etiquette/Code of Conduct/CPG etc... [29.]
   - How to get in touch/ask questions/get help (matrix)
 - [ ] Users & teams
   - Requesting access - requesting to be part of teams
-- [ ] Triaging issues
+- [ ] Triaging issues [30.]
 - [ ] Reviewing pull requests
   - PRs we accept
 - [ ] Contributor spotlight
-- [ ] Changelog
+- [ ] Changelog [4.]
+
+[21. 32. 33. 34. 43. 54. 56. 57.]
 
 ### Existing docs (GitHub & MDN)
 
