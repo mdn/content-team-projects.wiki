@@ -12,13 +12,13 @@ We'll write anything pertaining to the tasks below, then we will look to move an
 
 Each of these will be converted into its own issue when work is undertaken and linked here:
 
-- [ ] Change the name - it's the MDN Contributor's Handbook
-- [ ] Update style
-- [ ] Create sidebar to reflect below (we can do this bit by bit)
+- [] Change the name - it's the MDN Contributor's Handbook
+- [] Update style
+- [] Create sidebar to reflect below (we can do this bit by bit)
 
 ### Pages
 
-- [ ] Home https://github.com/mdn/content-team-projects/issues/13
+- [] Home https://github.com/mdn/content-team-projects/issues/13
   - Explain MDN is open source
   - Link to two areas: Contribution & Governance
   - Etiquette/Code of Conduct/CPG etc...
@@ -26,31 +26,31 @@ Each of these will be converted into its own issue when work is undertaken and l
 
 #### Contribute section
 
-- [ ] Landing page
+- [] Landing page
   - Ways to contribute: Fixing issues, Learn forum, Translated content
   - Quick start guide (for people who are familiar with git) link to more detailed guide
   - Overview of other repositories (examples, data, bcd)
   - How MDN works (yari, kuma, translated content, deployment time)
   - Etiquette/Code of Conduct/CPG etc...
   - How to get in touch/ask questions/get help (matrix)
-- [ ] Get started with GitHub and the content repository
-- [ ] Finding issues
+- [] Get started with GitHub and the content repository
+- [] Finding issues
   - Best way to contribute is fixing issues
   - Overview of issue labels
   - Issues on other repositories
-- [ ] Pull requests
+- [] Pull requests
   - Opening a pull request
   - What to expect from a review
   - Pull requests we accept (external links, batch changes, batch grammer updates)
-- [ ] Helping with the Learn forum
-- [ ] How to write
+- [] Helping with the Learn forum
+- [] How to write
   - What we document (different languages, sections)
   - Writing style guide
-  - [ ] General page structure overview
+  - [] General page structure overview
     - Markdown (consistency in elements)
     - Frontmatter
-  - [ ] Different page types
-    - [ ] List different page types & instructions with page templates
+  - [] Different page types
+    - [] List different page types & instructions with page templates
       - HTML
       - CSS
       - JS
