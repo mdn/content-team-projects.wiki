@@ -26,7 +26,7 @@ Each of these will be converted into its own issue when work is undertaken and l
 
 #### Contribute section
 
-- [ ] Landing page
+- [ ] Landing page https://github.com/mdn/content-team-projects/issues/15
   - Ways to contribute: Fixing issues, Learn forum, Translated content
   - Quick start guide (for people who are familiar with git) link to more detailed guide
   - Overview of other repositories (examples, data, bcd)
