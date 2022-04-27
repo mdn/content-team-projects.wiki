@@ -43,7 +43,7 @@ Each of these will be converted into its own issue when work is undertaken and l
   - What to expect from a review
   - Pull requests we accept (external links, batch changes, batch grammer updates)
 - [ ] Helping with the Learn forum [11.]
-- [ ] How to write
+- [ ] How to write https://github.com/mdn/content-team-projects/issues/17
   - What we document (different languages, sections) [37. 38.]
     - webidl [25.]
   - Writing style guide [26. 28. 41.]
