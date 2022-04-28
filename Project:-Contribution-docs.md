@@ -12,8 +12,8 @@ We'll write anything pertaining to the tasks below, then we will look to move an
 
 Each of these will be converted into its own issue when work is undertaken and linked here:
 
-- [ ] Change the name - it's the MDN Contributor's Handbook
-- [ ] Update style
+- [ ] Change the name - it's the MDN Contributor's Handbook (maybe tbd)
+- [x] ~Update style~
 - [ ] Create sidebar to reflect below (we can do this bit by bit)
 
 ### Pages
@@ -24,9 +24,9 @@ Each of these will be converted into its own issue when work is undertaken and l
   - Etiquette/Code of Conduct/CPG etc... [29.]
   - How to get in touch/ask questions/get help (matrix)
 
-#### Contribute section
+#### Community (this will be org wide - we can be content specific within the different subject areas)
 
-- [ ] Landing page https://github.com/mdn/content-team-projects/issues/15
+- [ ] Landing page https://github.com/mdn/content-team-projects/issues/15 https://github.com/mdn/content-team-projects/issues/16
   - Ways to contribute: Fixing issues, Learn forum, Translated content [11.]
   - Quick start guide (for people who are familiar with git) link to more detailed guide
   - Overview of other repositories (examples, data, bcd) [13. 23. 31. 34.]
@@ -34,15 +34,28 @@ Each of these will be converted into its own issue when work is undertaken and l
   - Etiquette/Code of Conduct/CPG etc... [29.]
   - How to get in touch/ask questions/get help (matrix)
 - [ ] Get started with GitHub and the content repository [8. 16.]
-- [ ] Finding issues
+- [ ] Issues (raising, finding, triaging)
   - Best way to contribute is fixing issues [7. 6. 9.]
   - Overview of issue labels
   - Issues on other repositories
+  - Triaging issues [30.]
 - [ ] Pull requests
   - Opening a pull request
   - What to expect from a review
   - Pull requests we accept (external links, batch changes, batch grammer updates)
+  - Reviewing pull requests
+  - PRs we accept
 - [ ] Helping with the Learn forum [11.]
+- [ ] Users & teams
+  - Requesting access - requesting to be part of teams
+- [ ] Contributor spotlight
+- [ ] Changelog [4.]
+
+[21. 32. 33. 34. 43. 54. 56. 57.]
+
+
+#### How To Write
+
 - [ ] How to write https://github.com/mdn/content-team-projects/issues/17
   - What we document (different languages, sections) [37. 38.]
     - webidl [25.]
@@ -65,21 +78,8 @@ etc... (There's lots here)
   - Images & media [40.]
   - Attribution, copyright, licensing (see mdn/about)
   - Removing/moving pages [36.]
+- [ ] Changelog (can we check git history for this
 
-#### Governance Section
-
-- [ ] Landing page https://github.com/mdn/content-team-projects/issues/16
-  - Etiquette/Code of Conduct/CPG etc... [29.]
-  - How to get in touch/ask questions/get help (matrix)
-- [ ] Users & teams
-  - Requesting access - requesting to be part of teams
-- [ ] Triaging issues [30.]
-- [ ] Reviewing pull requests
-  - PRs we accept
-- [ ] Contributor spotlight
-- [ ] Changelog [4.]
-
-[21. 32. 33. 34. 43. 54. 56. 57.]
 
 ### Existing docs (GitHub & MDN)
 
