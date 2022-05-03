@@ -40,12 +40,12 @@ For moving, check issues & prs on repo to move, once closed/merged/address move 
 - [ ] stumptown-deployer
 - [ ] developer-portal
 - [ ] data (once webref is in)
-- [ ] mdn-storybook
+- [x] mdn-storybook
 - [ ] mdn.dev
 - [ ] headless-examples
 - [ ] browser-compat-toolkit
 - [ ] cross-browser-testing-lab
-- [ ] viewsourceconf
+- [x] viewsourceconf
 
 
 ### Research
