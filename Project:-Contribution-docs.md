@@ -113,7 +113,7 @@ Copy and re-write information. We'll move/update existing docs at the end of the
 1. contribute/howto/entry_glossary: Use info for How To Write section, remove, redirect
 1. contribute/howto/write_api_ref: Contains two subpages (webidl & sidebars) Write api should be in How To Write section, sidebars is out of date and should be removed, webidl is useful info and we should look at a way of including it.
 1. contribute/howto/write_for_seo: Include info in general styleguide, remove, redirect
-1. contribute/localize: Overview of translated-content. Can be included in repo overview, but should be part of mdn/translated-content. Remove, redirect to repo.
+1. contribute/localize: Overview of translated-content. Can be included in repo overview, but should be part of mdn/translated-content. [Remove, redirect to repo](https://github.com/mdn/content-team-projects/issues/22).
 1. contribute/markdown_in_mdn: Use info for How To Write - includes common components used. Remove, redirect
 1. contribute/open_source_ettiquette: This should be org wide, use for home page. Remove, redirect
 1. contribute/processes/content_bug_triage: Out of date, can be removed & redirected
