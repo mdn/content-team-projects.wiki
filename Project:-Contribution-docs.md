@@ -146,6 +146,16 @@ We can keep most of the below structures as is, just put them in the right place
 1. tools/unsupported_get_api: A yari thing
 1. yari/ More yari :)
 
+### There's a related folder
+
+1. index.md - not a great deal of useful stuff here
+1. criteria_for_inclusion - include in what we write
+1. process_for_selection - include in what we write section - but as own page 'How to apply'
+1. project_guidelines - same as above
+1. imsc - either keep in related folder - or move to web??
+
+### Also check the meta site
+
 ## Notes
 
 - [ ] Is there an org level way of mentioning the MDN team (for bat signal)?
