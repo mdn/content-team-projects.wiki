@@ -115,7 +115,7 @@ Copy and re-write information. We'll move/update existing docs at the end of the
 1. contribute/howto/write_for_seo: Include info in general styleguide, remove, redirect
 1. contribute/localize: Overview of translated-content. Can be included in repo overview, but should be part of mdn/translated-content. [Remove, redirect to repo](https://github.com/mdn/content-team-projects/issues/22).
 1. contribute/markdown_in_mdn: Use info for How To Write - includes common components used. Remove, redirect
-1. contribute/open_source_ettiquette: This should be org wide, use for home page. Remove, redirect
+1. contribute/open_source_ettiquette: This should be org wide, use for home page. [Remove, redirect](https://github.com/mdn/content-team-projects/issues/23)
 1. contribute/processes/content_bug_triage: Out of date, can be removed & redirected
 1. contribute/processes/matching_feature_browser_number: This is bcd specific really, it's good info but we need to decide where to put it
 1. contribute/processes/short_surveys: This seems like a good contender for the MDN_Feedback repo. We can remove it and create new guidelines, redirect
