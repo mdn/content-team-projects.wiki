@@ -26,7 +26,7 @@ Each of these will be converted into its own issue when work is undertaken and l
 
 #### Community (this will be org wide - we can be content specific within the different subject areas)
 
-- [ ] Landing page https://github.com/mdn/content-team-projects/issues/15 https://github.com/mdn/content-team-projects/issues/16
+- [ ] Landing page https://github.com/mdn/content-team-projects/issues/15 https://github.com/mdn/content-team-projects/issues/16 and https://github.com/mdn/content-team-projects/pull/24
   - Ways to contribute: Fixing issues, Learn forum, Translated content [11.]
   - Quick start guide (for people who are familiar with git) link to more detailed guide
   - Overview of other repositories (examples, data, bcd) [13. 23. 31. 34.]
