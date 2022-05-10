@@ -58,6 +58,7 @@ Each of these will be converted into its own issue when work is undertaken and l
 
 - [ ] How to write https://github.com/mdn/content-team-projects/issues/17
   - What we document (different languages, sections) [37. 38.]
+  - Researching technology (process for finding out what's technically correct) [4.]
     - webidl [25.]
   - Writing style guide [26. 28. 41.]
   - [ ] General page structure overview [41. 45. 47. 52.]
