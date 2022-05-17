@@ -88,7 +88,7 @@ Copy and re-write information. We'll move/update existing docs at the end of the
 
 #### mdn folder
 
-1. about: Info about licensing, linking. Use info, remove and redirect
+1. ~~about: Info about licensing, linking. Use info, remove and redirect~~ [TODO: remove page from /content]
 1. at_ten & history_of_mdn: Create one 'History' page, remove both pages & redirect
 1. contribute/: Overview - include info in homepage (slightly out of date). Remove, redirect
 1. contribute/changelog: Remove & redirect to meta changelog
