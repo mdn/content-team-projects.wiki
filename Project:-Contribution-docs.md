@@ -123,12 +123,12 @@ Copy and re-write information. We'll move/update existing docs at the end of the
 1. contribute/processes/workstream_assessment: Again probably something for the MDN Feedback repo and review this process. Initially move top level to mdn folder, and tackle as part of content strategy
 1. contribute/where_is_everything: List of repos, use, remove & redirect [S]
 1. ~guidelines/code_guidelines:~ A few sub pages for different code examples - might be worth putting alongside each page type. Use info, redirect, remove
-1. guidelines/convention_definitions: This is actually deprecated, obsolete and how to remove/archive pages. Need a page for delete/archive/move, but deprecated/obsolete probably can be rolled into page types/components
-1. guidelines/does_this_belong_on_MDN: Use for What We Document. Remove, redirect
-1. guidelines/editorial: Editorial policies - same as above
-1. guidelines/json_structured_data: Obsolete, remove
-1. guidelines/video: Roll into Images & Media, remove, redirect
-1. guidelines/writing_style_guide: Use for new Writing Style Guide and some bits for general page overview, remove, redirect
+1. ~guidelines/convention_definitions:~ This is actually deprecated, obsolete and how to remove/archive pages. Need a page for delete/archive/move, but deprecated/obsolete probably can be rolled into page types/components
+1. ~guidelines/does_this_belong_on_MDN:~ Use for What We Document. Remove, redirect
+1. ~guidelines/editorial:~ Editorial policies - same as above
+1. ~guidelines/json_structured_data:~ Obsolete, remove
+1. ~guidelines/video:~ Roll into Images & Media, remove, redirect
+1. ~guidelines/writing_style_guide:~ Use for new Writing Style Guide and some bits for general page overview, remove, redirect
 1. kitchensink: Can't do anything with this at the moment, so we'll leave it until we can (macros are removed)
 1. product_advisory_board: Is part of about, can be removed and redirected there. Take any useful info from sub pages and make org wide
 We can keep most of the below structures as is, just put them in the right place. Probably a case for index pages to list links to macros, components & page types
@@ -142,17 +142,17 @@ We can keep most of the below structures as is, just put them in the right place
 1. structures/quick_links: This has both component and macro in.
 1. structures/specifications_table: Macro instructions and more for if a macro isn't suitable. Should be integrated to common macros
 1. structures/syntax_sections
-1. tools/kumascript: This is related more to yari than writing docs
-1. tools/sample_server: Is this a thing anymore?
-1. tools/unsupported_get_api: A yari thing
-1. yari/ More yari :)
+1. tools/kumascript: This is related more to yari than writing docs [S]
+1. tools/sample_server: Is this a thing anymore? Remove - redirect to examples or similar
+1. tools/unsupported_get_api: A yari thing [S]
+1. yari/ More yari :) [S]
 
 ### There's a related folder
 
 1. index.md - not a great deal of useful stuff here
-1. criteria_for_inclusion - include in what we write
-1. process_for_selection - include in what we write section - but as own page 'How to apply'
-1. project_guidelines - same as above
+1. ~criteria_for_inclusion~ - include in what we write
+1. ~process_for_selection~ - include in what we write section - but as own page 'How to apply'
+1. ~project_guidelines~ - same as above
 1. imsc - either keep in related folder - or move to web??
 
 ### Also check the meta site
