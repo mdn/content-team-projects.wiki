@@ -7,7 +7,7 @@ Lists our reusable workflows and where they are used.
   * [mdn/bob](https://github.com/mdn/bob/blob/main/.github/workflows/auto-merge.yml)
   * [mdn/release-dashboard](https://github.com/mdn/release-dashboard/blob/main/.github/workflows/auto-merge.yml)
 
-Workflows that should be using the reusable workflow:
+### Workflows that should be using the reusable workflow:
 
 * [mdn/content](https://github.com/mdn/content/blob/main/.github/workflows/auto-merge.yml)
 * [mdn/interactive-examples](https://github.com/mdn/interactive-examples/blob/main/.github/workflows/auto-merge.yml)
