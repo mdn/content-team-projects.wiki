@@ -1,4 +1,6 @@
-Lists our reusable workflows and where they are used:
+Lists our reusable workflows and where they are used.
+
+## auto-merge
 
 * [auto-merge](https://github.com/mdn/workflows/blob/main/.github/workflows/auto-merge.yml)
   * [mdn/workflows](https://github.com/mdn/workflows/blob/main/.github/workflows/auto-merge-workflows.yml)
