@@ -1,0 +1,29 @@
+Lists our reusable workflows and where they are used:
+
+* [auto-merge](https://github.com/mdn/workflows/blob/main/.github/workflows/auto-merge.yml)
+  * [mdn/workflows](https://github.com/mdn/workflows/blob/main/.github/workflows/auto-merge-workflows.yml)
+  * [mdn/bob](https://github.com/mdn/bob/blob/main/.github/workflows/auto-merge.yml)
+  * [mdn/release-dashboard](https://github.com/mdn/release-dashboard/blob/main/.github/workflows/auto-merge.yml)
+
+Workflows that should be using the reusable workflow:
+
+* [mdn/content](https://github.com/mdn/content/blob/main/.github/workflows/auto-merge.yml)
+* [mdn/interactive-examples](https://github.com/mdn/interactive-examples/blob/main/.github/workflows/auto-merge.yml)
+* [mdn/translated-content](https://github.com/mdn/translated-content/blob/main/.github/workflows/auto-merge.yml)
+* [mdn/yari](https://github.com/mdn/yari/blob/main/.github/workflows/auto-merge.yml)
+* [mdn/kuma](https://github.com/mdn/kuma)
+* [mdn/todo-react](https://github.com/mdn/todo-react)
+* [mdn/markdown](https://github.com/mdn/markdown)
+* [mdn/todo-vue](https://github.com/mdn/todo-vue)
+* [mdn/serviceworker-cookbook](https://github.com/mdn/serviceworker-cookbook)
+
+
+### Needs Dependabot configuration
+
+* [mdn/express-locallibrary-tutorial](https://github.com/mdn/express-locallibrary-tutorial)
+* [mdn/todo-react](https://github.com/mdn/todo-react)
+* [mdn/todo-vue](https://github.com/mdn/todo-vue)
+* [mdn/mdn-utils](https://github.com/mdn/mdn-utils)
+* [mdn/data](https://github.com/mdn/data)
+* [mdn/bcd-utils](https://github.com/mdn/bcd-utils)
+* [mdn/serviceworker-cookbook](https://github.com/mdn/serviceworker-cookbook)
