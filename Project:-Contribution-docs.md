@@ -18,11 +18,11 @@ Each of these will be converted into its own issue when work is undertaken and l
 
 ### Pages
 
-- [ ] Home https://github.com/mdn/content-team-projects/issues/13 [1. 3. 5.]
-  - Explain MDN is open source
-  - Link to two areas: Contribution & Governance
-  - Etiquette/Code of Conduct/CPG etc... [29.]
-  - How to get in touch/ask questions/get help (matrix)
+- [x] Home https://github.com/mdn/content-team-projects/issues/13 [1. 3. 5.]
+  - ~Explain MDN is open source~
+  - ~Link to two areas: Contribution & Governance~
+  - ~Etiquette/Code of Conduct/CPG etc...~
+  - ~How to get in touch/ask questions/get help~
 
 #### Community (this will be org wide - we can be content specific within the different subject areas)
 
@@ -90,9 +90,9 @@ Copy and re-write information. We'll move/update existing docs at the end of the
 
 1. ~~about: Info about licensing, linking. Use info, remove and redirect~~ [TODO: remove page from /content]
 1. at_ten & history_of_mdn: Create one 'History' page, remove both pages & redirect
-1. contribute/: Overview - include info in homepage (slightly out of date). Remove, redirect
+1. ~contribute/: Overview - include info in homepage (slightly out of date). Remove, redirect~
 1. contribute/changelog: Take both this & meta and make into one page for new writing guidelines
-1. contribute/feedback: How to contribute/get in touch. Use info, remove & redirect [S]
+1. ~contribute/feedback: How to contribute/get in touch. Use info, remove & redirect~
 1. contribute/fixing_mdn_content_bugs: Guidance to fixing issues. Use info, remove & redirect [S]
 1. contribute/getting_started: Overview of picking up issues, get set up on GitHub etc... Use info, remove & redirect [S]
 1. contribute/github_beginners: How to get started on GitHub for beginners. Use info, remove & redirect [S]
