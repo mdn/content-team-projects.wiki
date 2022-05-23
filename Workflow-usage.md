@@ -19,6 +19,16 @@ Lists our reusable workflows and where they are used.
 * [mdn/todo-vue](https://github.com/mdn/todo-vue)
 * [mdn/serviceworker-cookbook](https://github.com/mdn/serviceworker-cookbook)
 
+## idle
+
+* [idle](https://github.com/mdn/workflows/blob/main/.github/workflows/idle-issues.yml)
+  * [mdn/content](https://github.com/mdn/content/blob/main/.github/workflows/idle-issues.yml)
+  * [mdn/yari](https://github.com/mdn/yari/blob/main/.github/workflows/mark-as-idle-issues-pr.yml)
+
+### Workflows that should be using the reusable workflow:
+
+Ideally, all repositories that are not archived should use this workflow. This is not to signal that we will close the issue or pull request necessarily, but as a signal that we need to triage the issue or pull request.
+
 
 ### Needs Dependabot configuration
 
