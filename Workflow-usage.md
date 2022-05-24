@@ -48,6 +48,14 @@ Ideally, all repositories that are not archived should use this workflow.
 
 Ideally, all repositories that are not archived and receive active contributions should use this workflow.
 
+## publish-release
+
+* [publish-release](https://github.com/mdn/workflows/blob/main/.github/workflows/publish-release.yml)
+  * [mdn/interactive-examples](https://github.com/mdn/interactive-examples/blob/main/.github/workflows/publish-release.yml)
+  * [mdn/markdown](https://github.com/mdn/markdown/blob/main/.github/workflows/publish-release.yml)
+  * [mdn/data](https://github.com/mdn/data/blob/main/.github/workflows/publish-release.yml)
+  * [mdn/bob](https://github.com/mdn/bob/blob/main/.github/workflows/publish-release.yml)
+
 
 ### Needs Dependabot configuration
 
