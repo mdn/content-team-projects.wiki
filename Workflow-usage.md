@@ -38,6 +38,16 @@ Ideally, all repositories that are not archived should use this workflow. This i
 
 Ideally, all repositories that are not archived should use this workflow.
 
+## pr-rebase-needed
+
+* [pr-rebase-needed](https://github.com/mdn/workflows/blob/main/.github/workflows/pr-rebase-needed.yml)
+  * [mdn/yari](https://github.com/mdn/yari/blob/main/.github/workflows/pr-rebase-needed.yml)
+  * [mdn/browser-compat-data](https://github.com/mdn/browser-compat-data/blob/main/.github/workflows/pr-rebase-needed.yml)
+
+### Workflows that should be using the reusable workflow:
+
+Ideally, all repositories that are not archived and receive active contributions should use this workflow.
+
 
 ### Needs Dependabot configuration
 
