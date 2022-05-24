@@ -29,6 +29,15 @@ Lists our reusable workflows and where they are used.
 
 Ideally, all repositories that are not archived should use this workflow. This is not to signal that we will close the issue or pull request necessarily, but as a signal that we need to triage the issue or pull request.
 
+## new-issues
+
+* [new-issues](https://github.com/mdn/workflows/blob/main/.github/workflows/new-issues.yml)
+  * [mdn/yari](https://github.com/mdn/yari/blob/main/.github/workflows/new-issues.yml)
+
+### Workflows that should be using the reusable workflow:
+
+Ideally, all repositories that are not archived should use this workflow.
+
 
 ### Needs Dependabot configuration
 
