@@ -56,6 +56,14 @@ Ideally, all repositories that are not archived and receive active contributions
   * [mdn/data](https://github.com/mdn/data/blob/main/.github/workflows/publish-release.yml)
   * [mdn/bob](https://github.com/mdn/bob/blob/main/.github/workflows/publish-release.yml)
 
+## json-lint
+
+* [json-lint](https://github.com/mdn/workflows/blob/main/.github/workflows/json-lint.yml)
+
+### Workflows that should be using the reusable workflow:
+
+* [mdn/content](https://github.com/mdn/content/blob/main/.github/workflows/json-lint.yml)
+
 
 ### Needs Dependabot configuration
 
