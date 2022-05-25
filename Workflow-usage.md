@@ -64,6 +64,14 @@ Ideally, all repositories that are not archived and receive active contributions
 
 * [mdn/content](https://github.com/mdn/content/blob/main/.github/workflows/json-lint.yml)
 
+## markdown-lint
+
+* [markdown-lint](https://github.com/mdn/workflows/blob/main/.github/workflows/markdown-lint.yml)
+
+### Workflows that should be using the reusable workflow:
+
+* [mdn/translated-content](https://github.com/mdn/content/blob/main/.github/workflows/markdown-lint.yml)
+
 
 ### Needs Dependabot configuration
 
