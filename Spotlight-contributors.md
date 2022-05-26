@@ -35,8 +35,15 @@ Really does a lot to help folks on the Learn Discourse
 
 - [GitHub profile](https://github.com/NiedziolkaMichal)
 - [Contributions on content](https://github.com/mdn/content/commits?author=NiedziolkaMichal)
-- [Contributions on Yari](https://github.com/mdn/yari/commits?author=NiedziolkaMichal)
+- [Contributions on Yari](https://github.com/mdn/yari/commits?author=cw118)
 - [Contributions on Interactive examples](https://github.com/mdn/interactive-examples/commits?author=NiedziolkaMichal)
+
+### cw118
+
+- [GitHub profile](https://github.com/cw118)
+- [Contributions on content](https://github.com/mdn/content/commits?author=cw118)
+- [Contributions on Yari](https://github.com/mdn/yari/commits?author=NiedziolkaMichal)
+- [Contributions on translated content](https://github.com/mdn/translated-content/commits?author=cw118)
 
 > NOTE: If you would like to be considered for a future contributor spotlight, please reach out to [@schalkneethling on Matrix](https://matrix.to/#/%23mdn:mozilla.org)
 
