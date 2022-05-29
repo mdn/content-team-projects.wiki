@@ -6,6 +6,12 @@ Please add contributors here we want to reach out to for our monthly contributor
 
 ## People
 
+### Josh-Cena
+
+- [GitHub profile](https://github.com/Josh-Cena)
+- [Contributions on content](https://github.com/mdn/content/commits?author=Josh-Cena)
+- [Contributions on Yari](https://github.com/mdn/yari/commits?author=Josh-Cena)
+
 ### danielhjacobs
 
 - [GitHub profile](https://github.com/danielhjacobs)
