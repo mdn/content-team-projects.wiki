@@ -55,8 +55,21 @@ Really does a lot to help folks on the Learn Discourse
 
 ### Previous spotlight contributors
 
+### TannerDolby
+
+- [GitHub profile](https://github.com/tannerdolby)
+- [Contributions on Yari](https://github.com/mdn/yari/commits?author=tannerdolby)
+- [Contributions on content](https://github.com/mdn/content/commits?author=tannerdolby)
+
 ### OnkarRuikar
 
 - [GitHub profile](https://github.com/OnkarRuikar)
 - [Contributions on content](https://github.com/mdn/content/commits?author=OnkarRuikar)
 - [Contributions on Yari](https://github.com/mdn/yari/commits?author=OnkarRuikar)
+
+### queengooborg
+
+- [GitHub profile](https://github.com/queengooborg)
+- [Contributions on content](https://github.com/mdn/content/commits?author=queengooborg)
+- [Contributions on Yari](https://github.com/mdn/yari/commits?author=queengooborg)
+- [Contributions on Browser compatibility data](https://github.com/mdn/browser-compat-data/commits?author=queengooborg)
