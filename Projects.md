@@ -12,6 +12,23 @@ A place to capture project ideas & notes. If there are related issues they can b
 - Improve CSS Learn docs
 - Think about where Firefox Web Developer release notes _should_ be (ie not MDN)
 
+## Project README
+
+At a minimum each project repository’s README should answer:
+
+- What does this project do?
+- Why is this project useful?
+- How do I get started?
+- Where can I get more help, if I need it?
+
+Depending on the project, the README could also answer:
+
+- How we handle contributions
+- What the goals of the project are
+- Information about licenses and attribution.
+
+From: https://opensource.guide/starting-a-project/#writing-a-readme
+
 ## Platform
 
 - Add Web Extensions into menu https://github.com/mdn/yari/issues/5876
