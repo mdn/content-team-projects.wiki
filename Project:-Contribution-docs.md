@@ -130,7 +130,7 @@ We can keep most of the below structures as is, just put them in the right place
 1. contribute/howto/add_or_update_bcd: [CHECK IN WITH VINYL]
 1. contribute/howto/convert_code_samples_to_be_live: [DELETE, redirect] (writing)
 1. contribute/howto/creating_interactive_exercise_help_learning: [DELETE, redirect] (writing)
-1. contribute/howto/creating_edit_page: [DELETE, redirect] (writing)
+1. ~contribute/howto/creating_edit_page: [DELETE, redirect] (writing)~
 1. contribute/howto/documenting_css_prop: [DELETE, redirect] (writing)
 1. contribute/howto/document_http_header: [DELETE, redirect] (writing)
 1. contribute/howto/document_web_errors: [DELETE, redirect] (writing)
