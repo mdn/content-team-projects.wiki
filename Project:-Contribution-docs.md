@@ -92,7 +92,7 @@ Copy and re-write information. We'll move/update existing docs at the end of the
 1. contribute/changelog: Take both this & meta and make into one page for new writing guidelines [MAKE CHANGLOGS AUTOMATED FOR REPOS, ADD CHANGLOG FILE TO WRITING DOCS: NO CONTENT, delete this page and redirect to new fresh changlog] (Writing docs)
 1. contribute/howto/ Lists subpages [DELETE redirect to writing docs index] (Writing docs)
 1. contribute/howto/migrate_external_content: Remove (archive?), redirect to writing docs. (Schalk): I believe this is all about content suggestions so, we should replace this with the process to follow for this. [FOR LATER]
-1. ??contribute/howto/tag: Out of date, use info in per page template. [DELETE, redirect] (Writing docs)
+1. ~contribute/howto/tag: Out of date, use info in per page template. [DELETE, redirect] (Writing docs)~
 1. contribute/howto/update_css_json_db: Will hopefully soon be out of date. This info should be on the mdn/data repo [DELETE, take info for mdn/data, redirect to there] (Community docs)
 1. contribute/processes/content_bug_triage: Out of date, can be removed & redirected [FOR LATER]
 1. contribute/processes/matching_feature_browser_number: This is bcd specific really, it's good info but we need to decide where to put it - move to bcd [CATCH UP WITH VINYL, DELETE redirect to bcd]
@@ -131,13 +131,13 @@ We can keep most of the below structures as is, just put them in the right place
 1. contribute/howto/convert_code_samples_to_be_live: [DELETE, redirect] (writing)
 1. contribute/howto/creating_interactive_exercise_help_learning: [DELETE, redirect] (writing)
 1. ~contribute/howto/creating_edit_page: [DELETE, redirect] (writing)~
-1. contribute/howto/documenting_css_prop: [DELETE, redirect] (writing)
-1. contribute/howto/document_http_header: [DELETE, redirect] (writing)
-1. contribute/howto/document_web_errors: [DELETE, redirect] (writing)
+1. ~contribute/howto/documenting_css_prop: [DELETE, redirect] (writing)~
+1. ~contribute/howto/document_http_header: [DELETE, redirect] (writing)~
+1. ~contribute/howto/document_web_errors: [DELETE, redirect] (writing)~
 1. contribute/howto/report_problem: [DELETE, redirect] (community)
-1. contribute/howto/entry_glossary: [DELETE, redirect] (writing)
-1. contribute/howto/write_api_ref: [DELETE, redirect] (writing)
-1. contribute/howto/write_for_seo: [DELETE, redirect] (writing styleguide)
+1. ~contribute/howto/entry_glossary: [DELETE, redirect] (writing)~
+1. ~contribute/howto/write_api_ref: [DELETE, redirect] (writing)~
+1. ~contribute/howto/write_for_seo: [DELETE, redirect] (writing styleguide)~
 1. contribute/localize: Overview of translated-content. [DELETE, redirect to translated content] (community)
 1. contribute/markdown_in_mdn: [DELETE, redirect] (writing)
 1. contribute/open_source_ettiquette: [DELETE, redirect] (community)
