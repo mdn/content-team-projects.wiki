@@ -142,13 +142,13 @@ We can keep most of the below structures as is, just put them in the right place
 1. contribute/markdown_in_mdn: [DELETE, redirect] (writing)
 1. contribute/open_source_ettiquette: [DELETE, redirect] (community)
 1. contribute/where_is_everything: List of repos, [DELETE, redirect] (community)
-1. guidelines/code_guidelines: [DELETE, redirect] (writing - styleguide)
+1. ~guidelines/code_guidelines: [DELETE, redirect] (writing - styleguide)~
 1. guidelines/convention_definitions: This is actually deprecated, obsolete [DELETE, redirect] (writing)
 1. guidelines/does_this_belong_on_MDN: [DELETE, redirect] (writing)
 1. guidelines/editorial: [DELETE, redirect] (writing)
 1. guidelines/json_structured_data: [DELETE, redirect] (writing structures)
 1. guidelines/video: [DELETE, redirect] (writing)
-1. guidelines/writing_style_guide: [DELETE, redirect] (writing)
+1. ~guidelines/writing_style_guide: [DELETE, redirect] (writing)~
 
 ### There's a related folder
 
