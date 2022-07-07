@@ -153,9 +153,9 @@ We can keep most of the below structures as is, just put them in the right place
 ### There's a related folder
 
 1. index.md - not a great deal of useful stuff here
-1. criteria_for_inclusion [DELETE, redirect] (writing)
-1. process_for_selection [DELETE, redirect] (writing)
-1. project_guidelines [DELETE, redirect] (writing)
+1. ~criteria_for_inclusion [DELETE, redirect] (writing)~
+1. ~process_for_selection [DELETE, redirect] (writing)~
+1. ~project_guidelines [DELETE, redirect] (writing)~
 1. imsc [MOVE TO web]
 
 ### Also check the meta site
