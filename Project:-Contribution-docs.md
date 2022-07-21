@@ -119,7 +119,7 @@ We can keep most of the below structures as is, just put them in the right place
 #### mdn folder done/moved
 
 1. ~about: Info about licensing, linking. Use info, remove and redirect~ [DELETE redirect] (writing)
-1. contribute/: Overview - include info in homepage (slightly out of date). [DELETE - check rest of folder - redirect to new writing landing page] (writing)
+1. contribute/: Overview - include info in homepage (slightly out of date). [DELETE - check rest of folder - redirect to new writing landing page] (community)
 1. contribute/feedback: How to contribute/get in touch. Use info, remove & redirect [DELETE, redirect to get in touch] (community)
 1. contribute/fixing_mdn_content_bugs: Guidance to fixing issues. Use info, remove & redirect [DELETE, redirect] (community)
 1. contribute/getting_started: Overview of picking up issues, get set up on GitHub etc... Use info, remove & redirect [DELETE, redirect] (community)
