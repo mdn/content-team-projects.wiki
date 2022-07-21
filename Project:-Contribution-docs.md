@@ -101,16 +101,16 @@ Copy and re-write information. We'll move/update existing docs at the end of the
 1. kitchensink: Can't do anything with this at the moment, so we'll leave it until we can (macros are removed) [LEAVE]
 1. product_advisory_board: Is part of about, can be removed and redirected there. Take any useful info from sub pages and make org wide
 We can keep most of the below structures as is, just put them in the right place. Probably a case for index pages to list links to macros, components & page types [FOR LATER]
-1. structures/ Can keep the copy here [THESE AND ALL BELOW CAN BE MOVED TO new page structures] (writing)
-1. structures/banners_notices
-1. structures/code_examples
-1. structures/compatibity_tables
-1. structures/live_samples
-1. structures/macros: Two sub pages, commonly used & other. Possibly merge into one for macro page. Remove, redirect
-1. structures/page_types: Include all of these, as is. One thing that would be nice is to separate the template from the 'How To' or possibly have a blank template
-1. structures/quick_links: This has both component and macro in.
-1. structures/specifications_table: Macro instructions and more for if a macro isn't suitable. Should be integrated to common macros
-1. structures/syntax_sections
+1. ~structures/ Can keep the copy here [THESE AND ALL BELOW CAN BE MOVED TO new page structures] (writing)~
+1. ~structures/banners_notices~
+1. ~structures/code_examples~
+1. ~structures/compatibity_tables~
+1. ~structures/live_samples~
+1. ~structures/macros: Two sub pages, commonly used & other. Possibly merge into one for macro page. Remove, redirect~
+1. ~structures/page_types: Include all of these, as is. One thing that would be nice is to separate the template from the 'How To' or possibly have a blank template~
+1. ~structures/quick_links: This has both component and macro in.~
+1. ~structures/specifications_table: Macro instructions and more for if a macro isn't suitable. Should be integrated to common macros~
+1. ~structures/syntax_sections~
 1. tools/kumascript: This is related more to yari than writing docs [S] [FOR LATER]
 1. tools/sample_server: Is this a thing anymore? Remove - redirect to examples or similar [FOR LATER]
 1. tools/unsupported_get_api: A yari thing [S] [FOR LATER]
