@@ -59,7 +59,7 @@ We can keep most of the below structures as is, just put them in the right place
 1. contribute/github_cheatsheet: [DELETE, redirect] (community)
 1. contribute/help_beginners: How to help beginners in the learn forum. Use info, remove, redirect [DELETE, redirect] (community)
 1. contribute/howto/add_or_update_bcd: [CHECK IN WITH VINYL]
-1. contribute/howto/convert_code_samples_to_be_live: [DELETE, redirect] (writing)
+1. ~contribute/howto/convert_code_samples_to_be_live: [DELETE, redirect] (writing)~
 1. contribute/howto/creating_interactive_exercise_help_learning: [DELETE, redirect] (writing)
 1. ~contribute/howto/creating_edit_page: [DELETE, redirect] (writing)~
 1. ~contribute/howto/documenting_css_prop: [DELETE, redirect] (writing)~
