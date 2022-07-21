@@ -70,7 +70,7 @@ We can keep most of the below structures as is, just put them in the right place
 1. ~contribute/howto/write_api_ref: [DELETE, redirect] (writing)~
 1. ~contribute/howto/write_for_seo: [DELETE, redirect] (writing styleguide)~
 1. contribute/localize: Overview of translated-content. [DELETE, redirect to translated content] (community)
-1. contribute/markdown_in_mdn: [DELETE, redirect] (writing)
+1. ~contribute/markdown_in_mdn: [DELETE, redirect] (writing)~
 1. contribute/open_source_ettiquette: [DELETE, redirect] (community)
 1. contribute/where_is_everything: List of repos, [DELETE, redirect] (community)
 1. ~guidelines/code_guidelines: [DELETE, redirect] (writing - styleguide)~
