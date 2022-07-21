@@ -3,83 +3,14 @@
 This is the tracking doc for the MDN Content teams project: Contributors Docs
 
 The approach would be to define two major sections for the docs:
-- Help for contributors
-- Guidelines for core team and maintainers (NB some of this bleeds into organisation wide governance, but we'll keep it focussed on content for now and expand for org wide later)
+- Writing guidelines
+- Community guidelines
 
 We'll write anything pertaining to the tasks below, then we will look to move and update existing documentation that is on GitHub and MDN itself. We can define this better once the initial content is written.
 
-## Tasks
 
-Each of these will be converted into its own issue when work is undertaken and linked here:
+### Architecture (sidebar)
 
-- [ ] Change the name - it's the MDN Contributor's Handbook (maybe tbd)
-- [x] ~Update style~
-- [ ] Create sidebar to reflect below (we can do this bit by bit)
-
-### Pages
-
-- [x] Home https://github.com/mdn/content-team-projects/issues/13 [1. 3. 5.]
-  - ~Explain MDN is open source~
-  - ~Link to two areas: Contribution & Governance~
-  - ~Etiquette/Code of Conduct/CPG etc...~
-  - ~How to get in touch/ask questions/get help~
-
-#### Community (this will be org wide - we can be content specific within the different subject areas)
-
-- [x] Landing page https://github.com/mdn/content-team-projects/issues/15 https://github.com/mdn/content-team-projects/issues/16 and https://github.com/mdn/content-team-projects/pull/24
-  - Ways to contribute: Fixing issues, Learn forum, Translated content [11.]
-  - Quick start guide (for people who are familiar with git) link to more detailed guide
-  - Overview of other repositories (examples, data, bcd) [13. 23. 31. 34.]
-  - How MDN works (yari, kuma, translated content, deployment time) [27. 34.]
-  - Etiquette/Code of Conduct/CPG etc... [29.]
-  - How to get in touch/ask questions/get help (matrix)
-- [ ] Get started with GitHub and the content repository [8. 16.]
-- [ ] Issues (raising, finding, triaging)
-  - Best way to contribute is fixing issues [7. 6. 9.]
-  - Overview of issue labels
-  - Issues on other repositories
-  - Triaging issues [30.]
-- [ ] Pull requests
-  - Opening a pull request
-  - What to expect from a review
-  - Pull requests we accept (external links, batch changes, batch grammer updates)
-  - Reviewing pull requests
-  - PRs we accept
-- [ ] Helping with the Learn forum [11.]
-- [ ] Users & teams
-  - Requesting access - requesting to be part of teams
-- [ ] Contributor spotlight
-- [ ] Changelog [4.]
-
-[21. 32. 33. 34. 43. 54. 56. 57.]
-
-
-#### How To Write
-
-- [ ] How to write https://github.com/mdn/content-team-projects/issues/17
-  - What we document (different languages, sections) [37. 38.]
-  - Researching technology (process for finding out what's technically correct) [4.]
-    - webidl [25.]
-  - Writing style guide [26. 28. 41.]
-  - [ ] General page structure overview [41. 45. 47. 52.]
-    - Markdown (consistency in elements) [36.]
-    - Frontmatter [22.]
-  - [ ] Different page types
-    - [ ] List different page types & instructions with page templates [50.]
-      - HTML
-      - CSS [17.]
-      - JS [19.]
-      - Web API [25.]
-      - Learn
-      - Glossary [24.]
-      - HTTP [18.]
-etc... (There's lots here)
-  - Macros [49. 51. 52.]
-  - Code examples [14. 15. 35. 46. 48. 53.]
-  - Images & media [40.]
-  - Attribution, copyright, licensing (see mdn/about)
-  - Removing/moving pages [36.]
-- [ ] Changelog (can we check git history for this
 
 
 ### Existing docs (GitHub & MDN)
@@ -162,7 +93,6 @@ We can keep most of the below structures as is, just put them in the right place
 
 ## Notes
 
-- [ ] Is there an org level way of mentioning the MDN team (for bat signal)?
 - [ ] Does github have a way to tell people when these docs have changed?
 
 ### Discussions
@@ -170,3 +100,69 @@ We can keep most of the below structures as is, just put them in the right place
 19.04.22: Started creating a new sidebar structure based on reader flow & splitting up writing with governance
 
 22.04.22: _How_ should we write this? There's things which are org wide & not specific to content - does that influence where these docs are, or should they be split?
+
+### 21.07.22 Legacy notes
+
+- [x] Home https://github.com/mdn/content-team-projects/issues/13 [1. 3. 5.]
+  - ~Explain MDN is open source~
+  - ~Link to two areas: Contribution & Governance~
+  - ~Etiquette/Code of Conduct/CPG etc...~
+  - ~How to get in touch/ask questions/get help~
+
+#### Community (this will be org wide - we can be content specific within the different subject areas)
+
+- [x] Landing page https://github.com/mdn/content-team-projects/issues/15 https://github.com/mdn/content-team-projects/issues/16 and https://github.com/mdn/content-team-projects/pull/24
+  - Ways to contribute: Fixing issues, Learn forum, Translated content [11.]
+  - Quick start guide (for people who are familiar with git) link to more detailed guide
+  - Overview of other repositories (examples, data, bcd) [13. 23. 31. 34.]
+  - How MDN works (yari, kuma, translated content, deployment time) [27. 34.]
+  - Etiquette/Code of Conduct/CPG etc... [29.]
+  - How to get in touch/ask questions/get help (matrix)
+- [ ] Get started with GitHub and the content repository [8. 16.]
+- [ ] Issues (raising, finding, triaging)
+  - Best way to contribute is fixing issues [7. 6. 9.]
+  - Overview of issue labels
+  - Issues on other repositories
+  - Triaging issues [30.]
+- [ ] Pull requests
+  - Opening a pull request
+  - What to expect from a review
+  - Pull requests we accept (external links, batch changes, batch grammer updates)
+  - Reviewing pull requests
+  - PRs we accept
+- [ ] Helping with the Learn forum [11.]
+- [ ] Users & teams
+  - Requesting access - requesting to be part of teams
+- [ ] Contributor spotlight
+- [ ] Changelog [4.]
+
+[21. 32. 33. 34. 43. 54. 56. 57.]
+
+
+#### How To Write
+
+- [ ] How to write https://github.com/mdn/content-team-projects/issues/17
+  - What we document (different languages, sections) [37. 38.]
+  - Researching technology (process for finding out what's technically correct) [4.]
+    - webidl [25.]
+  - Writing style guide [26. 28. 41.]
+  - [ ] General page structure overview [41. 45. 47. 52.]
+    - Markdown (consistency in elements) [36.]
+    - Frontmatter [22.]
+  - [ ] Different page types
+    - [ ] List different page types & instructions with page templates [50.]
+      - HTML
+      - CSS [17.]
+      - JS [19.]
+      - Web API [25.]
+      - Learn
+      - Glossary [24.]
+      - HTTP [18.]
+etc... (There's lots here)
+  - Macros [49. 51. 52.]
+  - Code examples [14. 15. 35. 46. 48. 53.]
+  - Images & media [40.]
+  - Attribution, copyright, licensing (see mdn/about)
+  - Removing/moving pages [36.]
+- [ ] Changelog (can we check git history for this
+
