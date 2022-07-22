@@ -78,7 +78,7 @@ We can keep most of the below structures as is, just put them in the right place
 1. ~guidelines/does_this_belong_on_MDN: [DELETE, redirect] (writing)~
 1. ~guidelines/editorial: [DELETE, redirect] (writing)~
 1. ~guidelines/json_structured_data: [DELETE, redirect] (writing structures)~
-1. guidelines/video: [DELETE, redirect] (writing)
+1. ~guidelines/video: [DELETE, redirect] (writing)~
 1. ~guidelines/writing_style_guide: [DELETE, redirect] (writing)~
 
 ### There's a related folder
